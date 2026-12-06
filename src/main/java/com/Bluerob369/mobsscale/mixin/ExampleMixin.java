@@ -1,4 +1,4 @@
-package com.example.mixin;
+package com.Bluerob369.mobsscale.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;
