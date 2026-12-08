@@ -8,7 +8,9 @@
         "Bluerob369"
     ],
     "contact": {
-        "sources": "https://github.com/Bluerob369/MobsScale"
+        "homepage": "https://github.com/Bluerob369/MobsScale/",
+        "sources": "https://github.com/Bluerob369/MobsScale",
+        "issues": "https://github.com/Bluerob369/MobsScale/issues"
     },
     "license": "MIT",
     "icon": "assets/mobsscale/icon.png",
@@ -19,10 +21,12 @@
         ],
         "client": [
             "com.Bluerob369.mobsscale.client.MobsScaleClient"
+        ],
+        "modmenu": [
+            "com.Bluerob369.mobsscale.client.MobsScaleModMenu"
         ]
     },
     "mixins": [
-        "mobsscale.mixins.json",
         {
             "config": "mobsscale.client.mixins.json",
             "environment": "client"
@@ -34,4 +38,4 @@
         "java": ">=25",
         "fabric-api": "*"
     }
-}   
+}
